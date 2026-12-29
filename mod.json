@@ -1,0 +1,279 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "custom.main-difficulty",
+    "name": "Main Level Difficulty",
+    "version": "v1.0.0",
+    "developer": "Custom",
+    "description": "Cambia l'icona della difficolta dei livelli principali.",
+    "settings": {
+        "stereo-madness": {
+            "type": "string",
+            "name": "Stereo Madness",
+            "default": "Easy",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "back-on-track": {
+            "type": "string",
+            "name": "Back On Track",
+            "default": "Easy",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "polargeist": {
+            "type": "string",
+            "name": "Polargeist",
+            "default": "Normal",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "dry-out": {
+            "type": "string",
+            "name": "Dry Out",
+            "default": "Normal",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "base-after-base": {
+            "type": "string",
+            "name": "Base After Base",
+            "default": "Hard",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "cant-let-go": {
+            "type": "string",
+            "name": "Cant Let Go",
+            "default": "Hard",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "jumper": {
+            "type": "string",
+            "name": "Jumper",
+            "default": "Harder",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "time-machine": {
+            "type": "string",
+            "name": "Time Machine",
+            "default": "Harder",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "cycles": {
+            "type": "string",
+            "name": "Cycles",
+            "default": "Harder",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "xstep": {
+            "type": "string",
+            "name": "xStep",
+            "default": "Insane",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "clutterfunk": {
+            "type": "string",
+            "name": "Clutterfunk",
+            "default": "Insane",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "theory-of-everything": {
+            "type": "string",
+            "name": "Theory of Everything",
+            "default": "Insane",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "electroman-adventures": {
+            "type": "string",
+            "name": "Electroman Adventures",
+            "default": "Insane",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "electrodynamix": {
+            "type": "string",
+            "name": "Electrodynamix",
+            "default": "Insane",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "hexagon-force": {
+            "type": "string",
+            "name": "Hexagon Force",
+            "default": "Insane",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "blast-processing": {
+            "type": "string",
+            "name": "Blast Processing",
+            "default": "Harder",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "geometrical-dominator": {
+            "type": "string",
+            "name": "Geometrical Dominator",
+            "default": "Harder",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "fingerdash": {
+            "type": "string",
+            "name": "Fingerdash",
+            "default": "Insane",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        },
+        "dash": {
+            "type": "string",
+            "name": "Dash",
+            "default": "Insane",
+            "one-of": [
+                "Easy",
+                "Normal",
+                "Hard",
+                "Harder",
+                "Insane",
+                "Easy Demon",
+                "Medium Demon"
+            ]
+        }
+    }
+}
